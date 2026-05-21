@@ -1,0 +1,4 @@
+# pnpm 10+ 把「允许执行 postinstall 构建脚本」的白名单放在这里。
+# esbuild 需要在安装时执行脚本来落地平台二进制。
+allowBuilds:
+  esbuild: true
